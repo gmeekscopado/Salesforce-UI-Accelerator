@@ -22,7 +22,6 @@ Entering A Lead
     ClickText                   New
     UseModal                    On                          # Only find fields from open modal dialoge
     VerifyText                  Lead Information
-${Lead_Conversion_Testing.Lead_Salutation}
     Picklist                    Salutation                  ${Lead_Conversion_Testing.Lead_Salutation}
     TypeText                    First Name                  ${Lead_Conversion_Testing.Lead_FirstName}
     TypeText                    Last Name                   ${Lead_Conversion_Testing.Lead_LastName}
