@@ -203,7 +203,7 @@ Create A Contact For The Account
     ClickUntil                  Contact Information         New
     Picklist                    Salutation                  ${CONTACT_SALUTATION}
     TypeText                    First Name                  ${Lead_Conversion_Testing.Contact_FirstName}
-    TypeText                    Last Name                   ${Lead_Conversion_Testing.Contact_FirstName}
+    TypeText                    Last Name                   ${Lead_Conversion_Testing.Contact_LastName}
 
     # Generate random phone numbers for contact
     ${contact_phone}=           Generate Phone Number
