@@ -33,14 +33,12 @@ ${Lead_Conversion_Testing.Lead_Salutation}
     TypeText                    Title                       ${Lead_Conversion_Testing.Lead_Title}                   Address Information
     TypeText                    Email                       ${Lead_Conversion_Testing.Lead_Email}                   Rating
     TypeText                    Website                     ${Lead_Conversion_Testing.Account_Website}
-    PickList                    Lead Source                 Partner Referral
-
     TypeText                    Zip/Postal Code             ${Lead_Conversion_Testing.Lead_ZipCode}
     PickList                    Product Interest            ${Lead_Conversion_Testing.Product_Of_Interest}
     Picklist                    Lead Source                 ${Lead_Conversion_Testing.Lead_Source}
     ClickText                   Save                        partial_match=False
     UseModal                    Off
-    Sleep                       1
+    VerifyText                  was created                 timeout=20
 
     ClickText                   Details
     VerifyField                 Name                        ${Lead_Conversion_Testing.Lead_Salutation_FullName}
