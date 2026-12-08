@@ -126,7 +126,7 @@ Fill MFA
 Verify JWT Authentication
     [Documentation]    Uses JWT Authentication via an external Client Appstate
     # This is the preferred authentication method now:
-    JWTAuthenticate    ${client_id}    ${username}    ${private_key}
+    JWTAuthenticate    ${SF_JWT_CLIENT_ID}    ${SF_JWT_USERNAME}    ${SF_JWT_PRIVATE_KEY}
     JwtLogin
     LaunchApp    Sales
     
