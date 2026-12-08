@@ -215,8 +215,7 @@ Create A Contact For The Account
     TypeText                    Email                       ${Lead_Conversion_Testing.Contact_Email}                anchor=Reports To
     TypeText                    Title                       ${CONTACT_TITLE}
     ClickText                   Save                        partial_match=False
-    Sleep                       1
-    VerifyText                  was created.
+    VerifyText                  was created                 timeout=20
     ClickText                   Contacts
     VerifyText                  ${Lead_Conversion_Testing.Contact_FirstName} ${Lead_Conversion_Testing.Contact_LastName}
 
@@ -227,5 +226,4 @@ Verify Test Data Is Deleted
     Appstate                    Home
     LaunchApp                   ${APP_SALES}
     ClickText                   Accounts
-    Set Suite Variable          ${data}                     ${Lead_Conversion_Testing.Account_Name}
     VerifyNoMatchingAccounts    ${Lead_Conversion_Testing.Account_Name}
