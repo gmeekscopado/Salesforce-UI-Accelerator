@@ -68,10 +68,12 @@ Converting A Lead To Opportunity-Account-Contact
     ClickText                   Leads
     ClickText                   ${Lead_Conversion_Testing.Lead_FirstName} ${Lead_Conversion_Testing.Lead_LastName}
 
-    ClickUntil                  Convert Lead                Convert
-    ClickText                   Opportunity                 2
+    ClickUntil                  Convert Lead                Convert                     timeout=20
+    UseModal                    On
+    ClickText                   Opportunity
     TypeText                    Opportunity Name            ${Lead_Conversion_Testing.OpportunityName}
-    ClickText                   Convert                     2
+    ClickText                   Convert                     partial_match=False
+    UseModal                    Off
     VerifyText                  Your lead has been converted                            timeout=30
 
     ClickText                   Go to Leads
