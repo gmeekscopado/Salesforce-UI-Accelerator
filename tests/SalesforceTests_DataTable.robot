@@ -153,7 +153,7 @@ Creating An Opportunity For The Account
     TypeText                    Description                 ${OPPORTUNITY_DESCRIPTION}
     ClickText                   Save                        partial_match=False         # Do not accept partial match, i.e. "Save All"
 
-    Sleep                       1
+    VerifyText                  was created                 timeout=20
     ClickText                   Opportunities
     VerifyText                  ${Lead_Conversion_Testing.OpportunityName}
 
